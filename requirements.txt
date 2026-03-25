@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+torch
+transformers
+sentence-transformers
+onnx
+onnxruntime
+httpx
+psutil
+pydantic

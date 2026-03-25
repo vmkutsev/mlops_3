@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "requests": 400.0,
+    "concurrency": 32.0,
+    "throughput_rps": 55.07695972428478,
+    "latency_mean_ms": 570.8098934999998,
+    "latency_p50_ms": 574.8076999998375,
+    "latency_p95_ms": 709.5564000001104,
+    "cpu_avg_percent": 364.64597701149427,
+    "rss_peak_mb": 520.4296875
+  },
+  "onnx": {
+    "requests": 400.0,
+    "concurrency": 32.0,
+    "throughput_rps": 298.6486075844589,
+    "latency_mean_ms": 100.89466374996618,
+    "latency_p50_ms": 100.72149999996327,
+    "latency_p95_ms": 114.85199999970064,
+    "cpu_avg_percent": 104.225,
+    "rss_peak_mb": 523.4453125
+  },
+  "onnx_dynamic": {
+    "requests": 400.0,
+    "concurrency": 32.0,
+    "throughput_rps": 192.34669799870218,
+    "latency_mean_ms": 159.21139375003577,
+    "latency_p50_ms": 160.6633999999758,
+    "latency_p95_ms": 222.27999999995518,
+    "cpu_avg_percent": 87.95161290322581,
+    "rss_peak_mb": 526.1328125
+  }
+}
